@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-edge3
-  version: "5.2.1"
+  version: "5.2.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_edge3-${{ version }}.tar.gz
-  sha256: 7264f73ed68fcf6baed1c474a3648c157b81c3ee4796ebc0547c7865dc4c1990
+  sha256: e6cd4b5573db6f6fc5c4dac35371c8d9fcad503387ad7e0527744dad5e6ab815
 
 build:
   noarch: python
